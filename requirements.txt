@@ -1,0 +1,8 @@
+opencv-python
+numpy
+librosa
+scipy
+ffmpeg-python
+openai-whisper
+torch
+requests

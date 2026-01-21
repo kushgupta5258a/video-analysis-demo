@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Audio & video files
+*.mp4
+*.wav
+*.mp3
+*.avi
+*.mov
+*.mkv
+
+# Generated / temp files
+audio.wav
+output_audio.wav
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
